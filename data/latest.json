@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T08:24:55+00:00",
+  "generated_at_utc": "2026-12-08T11:04:50+00:00",
   "strategy": "Kumo Breakout 9/26/52 (daily, bougies clôturées)",
   "universe": "top 100 perps Hyperliquid par volume moyen 90 j, HIP-3 inclus",
   "scanned": 100,
@@ -23,7 +23,7 @@
       "future_kumo": "vert",
       "future_kumo_confirms": false,
       "vol_moy_90j_usd": 36163542,
-      "volume_24h_usd": 125943323,
+      "volume_24h_usd": 130281200,
       "max_leverage": 20
     },
     {
@@ -45,7 +45,7 @@
       "future_kumo": "rouge",
       "future_kumo_confirms": true,
       "vol_moy_90j_usd": 22392094,
-      "volume_24h_usd": 23889051,
+      "volume_24h_usd": 23829486,
       "max_leverage": 20
     },
     {
@@ -67,7 +67,7 @@
       "future_kumo": "vert",
       "future_kumo_confirms": false,
       "vol_moy_90j_usd": 13107625,
-      "volume_24h_usd": 4432154,
+      "volume_24h_usd": 4237953,
       "max_leverage": 10
     },
     {
@@ -89,7 +89,7 @@
       "future_kumo": "rouge",
       "future_kumo_confirms": true,
       "vol_moy_90j_usd": 5570409,
-      "volume_24h_usd": 2678063,
+      "volume_24h_usd": 2579518,
       "max_leverage": 10
     },
     {
@@ -111,7 +111,7 @@
       "future_kumo": "vert",
       "future_kumo_confirms": false,
       "vol_moy_90j_usd": 5439217,
-      "volume_24h_usd": 10342065,
+      "volume_24h_usd": 10094542,
       "max_leverage": 10
     },
     {
@@ -133,7 +133,7 @@
       "future_kumo": "vert",
       "future_kumo_confirms": false,
       "vol_moy_90j_usd": 3768670,
-      "volume_24h_usd": 3283968,
+      "volume_24h_usd": 3195899,
       "max_leverage": 10
     }
   ],
