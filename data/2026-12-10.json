@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T09:47:58+00:00",
+  "generated_at_utc": "2026-12-10T14:38:06+00:00",
   "strategy": "Kumo Breakout 9/26/52 (daily, bougies clôturées)",
   "universe": "top 100 perps Hyperliquid par volume moyen 90 j, HIP-3 inclus",
   "scanned": 100,
@@ -23,7 +23,7 @@
       "future_kumo": "rouge",
       "future_kumo_confirms": true,
       "vol_moy_90j_usd": 15731952,
-      "volume_24h_usd": 15407673,
+      "volume_24h_usd": 13169938,
       "max_leverage": 5
     },
     {
@@ -45,7 +45,7 @@
       "future_kumo": "vert",
       "future_kumo_confirms": true,
       "vol_moy_90j_usd": 5049515,
-      "volume_24h_usd": 4104063,
+      "volume_24h_usd": 4500337,
       "max_leverage": 10
     }
   ],
