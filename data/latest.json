@@ -1,8 +1,31 @@
 {
-  "generated_at_utc": "2026-12-13T13:38:31+00:00",
+  "generated_at_utc": "2026-12-14T14:24:46+00:00",
   "strategy": "Kumo Breakout 9/26/52 (daily, bougies clôturées)",
   "universe": "top 100 perps Hyperliquid par volume moyen 90 j, HIP-3 inclus",
   "scanned": 100,
-  "signals": [],
+  "signals": [
+    {
+      "coin": "xyz:MRNA",
+      "dex": "xyz",
+      "params": "9/26/52",
+      "direction": "LONG",
+      "candle_date": "2026-12-13",
+      "close": 236.01,
+      "kumo_top": 235.10250000000002,
+      "kumo_bottom": 228.03,
+      "kumo_thickness_pct": 3.0,
+      "sl_opposite_edge": 228.03,
+      "sl_distance_pct": 3.38,
+      "tenkan": 251.76,
+      "kijun": 230.695,
+      "tenkan_above_kijun": true,
+      "chikou_confirms": true,
+      "future_kumo": "vert",
+      "future_kumo_confirms": true,
+      "vol_moy_90j_usd": 11397689,
+      "volume_24h_usd": 726825,
+      "max_leverage": 10
+    }
+  ],
   "errors": {}
 }
