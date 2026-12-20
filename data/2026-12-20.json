@@ -1,0 +1,31 @@
+{
+  "generated_at_utc": "2026-12-20T05:16:04+00:00",
+  "strategy": "Kumo Breakout 9/26/52 (daily, bougies clôturées)",
+  "universe": "top 100 perps Hyperliquid par volume moyen 90 j, HIP-3 inclus",
+  "scanned": 100,
+  "signals": [
+    {
+      "coin": "xyz:DELL",
+      "dex": "xyz",
+      "params": "9/26/52",
+      "direction": "SHORT",
+      "candle_date": "2026-12-19",
+      "close": 355.41,
+      "kumo_top": 434.43499999999995,
+      "kumo_bottom": 356.635,
+      "kumo_thickness_pct": 21.89,
+      "sl_opposite_edge": 434.43499999999995,
+      "sl_distance_pct": 22.23,
+      "tenkan": 324.96500000000003,
+      "kijun": 326.265,
+      "tenkan_above_kijun": false,
+      "chikou_confirms": false,
+      "future_kumo": "rouge",
+      "future_kumo_confirms": true,
+      "vol_moy_90j_usd": 3970022,
+      "volume_24h_usd": 176376,
+      "max_leverage": 10
+    }
+  ],
+  "errors": {}
+}
