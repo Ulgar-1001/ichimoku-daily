@@ -1,0 +1,53 @@
+{
+  "generated_at_utc": "2026-12-27T05:58:41+00:00",
+  "strategy": "Kumo Breakout 9/26/52 (daily, bougies clôturées)",
+  "universe": "top 100 perps Hyperliquid par volume moyen 90 j, HIP-3 inclus",
+  "scanned": 100,
+  "signals": [
+    {
+      "coin": "xyz:CXMT",
+      "dex": "xyz",
+      "params": "9/26/52",
+      "direction": "SHORT",
+      "candle_date": "2026-12-26",
+      "close": 5.4818,
+      "kumo_top": 6.1974,
+      "kumo_bottom": 5.515000000000001,
+      "kumo_thickness_pct": 12.45,
+      "sl_opposite_edge": 6.1974,
+      "sl_distance_pct": 13.05,
+      "tenkan": 5.8239,
+      "kijun": 5.90635,
+      "tenkan_above_kijun": false,
+      "chikou_confirms": true,
+      "future_kumo": "vert",
+      "future_kumo_confirms": false,
+      "vol_moy_90j_usd": 12789315,
+      "volume_24h_usd": 169948,
+      "max_leverage": 10
+    },
+    {
+      "coin": "PONS",
+      "dex": "core",
+      "params": "9/26/52",
+      "direction": "SHORT",
+      "candle_date": "2026-12-26",
+      "close": 0.12427,
+      "kumo_top": 0.227953,
+      "kumo_bottom": 0.12895299999999998,
+      "kumo_thickness_pct": 79.67,
+      "sl_opposite_edge": 0.227953,
+      "sl_distance_pct": 83.43,
+      "tenkan": 0.14690999999999999,
+      "kijun": 0.1202525,
+      "tenkan_above_kijun": true,
+      "chikou_confirms": false,
+      "future_kumo": "rouge",
+      "future_kumo_confirms": true,
+      "vol_moy_90j_usd": 7540341,
+      "volume_24h_usd": 1637019,
+      "max_leverage": 3
+    }
+  ],
+  "errors": {}
+}
